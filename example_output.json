@@ -1,0 +1,10 @@
+[
+  {
+    "prediction": 0,
+    "result": "No Machine Failure Detected"
+  },
+  {
+    "prediction": 1,
+    "result": "Machine Failure Detected"
+  }
+]
