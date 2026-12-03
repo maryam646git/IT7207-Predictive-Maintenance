@@ -1,10 +1,12 @@
 [
   {
     "prediction": 0,
-    "result": "No Machine Failure Detected"
+    "result": "No Machine Failure Detected",
+    "model_version": "xgboost-ai4i-v1.0"
   },
   {
     "prediction": 1,
-    "result": "Machine Failure Detected"
+    "result": "Machine Failure Detected",
+    "model_version": "xgboost-ai4i-v1.0"
   }
 ]
