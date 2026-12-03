@@ -1,9 +1,12 @@
-
 import os
 import json
 import joblib
 import numpy as np
 import pandas as pd
+
+
+# Model version
+MODEL_VERSION = "xgboost-ai4i-v1.0"
 
 
 # Required input features
@@ -90,7 +93,7 @@ def predict_fn(input_data, artifacts):
 
 
 def output_fn(prediction, accept):
-    """Return predictions as JSON."""
+    """Return predictions and model version as JSON."""
 
     results = [
         {
@@ -99,7 +102,8 @@ def output_fn(prediction, accept):
                 "Machine Failure Detected"
                 if value == 1
                 else "No Machine Failure Detected"
-            )
+            ),
+            "model_version": MODEL_VERSION
         }
         for value in prediction
     ]
